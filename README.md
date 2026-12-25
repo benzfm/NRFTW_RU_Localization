@@ -2,14 +2,9 @@
 Фанатский перевод на русский язык текстов, которых пока нет в официальной локализации PTR (Co-Op Preview) No Rest for the Wicked: таланты, руны и эффекты новой системы классов, новые предметы и интерфейс.
 # Установка
 Скачайте архив `NRFTW_RU_Localization_*.zip` из Releases.
-Скопируйте папку `RU_Localization` из архива в папку игры. Обычно это `C:\Program Files (x86)\Steam\steamapps\common\NoRestForTheWicked`. Должно получиться:
-```
-   NoRestForTheWicked\
-     NoRestForTheWicked_Data\
-     RU_Localization\
-       NRFTW_RU_Patcher.exe
-       NRFTW_RU_untranslated.xlsx
-   ```
+Откройте папку игры. В Steam: ПКМ по No Rest for the Wicked → «Управление» → «Просмотреть локальные файлы».
+Скопируйте папку `RU_Localization` из архива в папку игры.
+Должен получиться такой путь: \Steam\steamapps\common\NoRestForTheWicked
 Закройте игру, запустите `NRFTW_RU_Patcher.exe` и выберите 1.
 В игре выберите русский язык.
 Установка занимает несколько минут. Нужно около 4 ГБ свободного места на диске (под копии оригинальных файлов) и 8 ГБ оперативной памяти.
